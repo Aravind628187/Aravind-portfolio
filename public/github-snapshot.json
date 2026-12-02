@@ -1,0 +1,166 @@
+{
+  "fetchedAt": "2026-12-02",
+  "source": "https://api.github.com/users/Aravind628187/repos",
+  "repositories": [
+    {
+      "name": "Orbit-ERP-CRM",
+      "html_url": "https://github.com/Aravind628187/Orbit-ERP-CRM",
+      "description": "Orbit ERP + CRM \u2013 Mini ERP & CRM Operations Portal",
+      "language": "JavaScript",
+      "stargazers_count": 1,
+      "updated_at": "2026-09-03T08:03:57Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Aravind628187",
+      "html_url": "https://github.com/Aravind628187/Aravind628187",
+      "description": null,
+      "language": null,
+      "stargazers_count": 2,
+      "updated_at": "2026-08-25T08:50:25Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Aravind-portfolio",
+      "html_url": "https://github.com/Aravind628187/Aravind-portfolio",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 0,
+      "updated_at": "2026-08-22T01:18:44Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "atlas-ai-financial-assistant",
+      "html_url": "https://github.com/Aravind628187/atlas-ai-financial-assistant",
+      "description": "AI-powered Telegram financial assistant with market tracking, alerts, personalized briefings, and a live analytics dashboard.",
+      "language": "Python",
+      "stargazers_count": 0,
+      "updated_at": "2026-08-10T11:43:22Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "OIBSIP",
+      "html_url": "https://github.com/Aravind628187/OIBSIP",
+      "description": "Oasis Infobyte Internship Projects",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "updated_at": "2026-08-03T08:56:08Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "LeadFlow-Pro",
+      "html_url": "https://github.com/Aravind628187/LeadFlow-Pro",
+      "description": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "updated_at": "2026-07-31T19:43:11Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "arc-ai",
+      "html_url": "https://github.com/Aravind628187/arc-ai",
+      "description": "Modern AI-powered web application built with React, Vite, JavaScript, and Tailwind CSS.",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "updated_at": "2026-07-16T20:14:55Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "support-copilot",
+      "html_url": "https://github.com/Aravind628187/support-copilot",
+      "description": "AI-powered customer support ticket management platform built with React, Node.js, Express, Prisma, PostgreSQL, and Gemini AI.",
+      "language": "TypeScript",
+      "stargazers_count": 1,
+      "updated_at": "2026-07-13T17:59:48Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "enterprise-ai-bi-platform",
+      "html_url": "https://github.com/Aravind628187/enterprise-ai-bi-platform",
+      "description": "Enterprise AI Business Intelligence Platform with AutoML, Analytics, Forecasting, AI Chat, Reports, and Role-Based Authentication.",
+      "language": "Python",
+      "stargazers_count": 0,
+      "updated_at": "2026-06-30T18:51:08Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "AI-Powered-Transaction-Processing-Pipeline",
+      "html_url": "https://github.com/Aravind628187/AI-Powered-Transaction-Processing-Pipeline",
+      "description": "AI-Powered Transaction Processing Pipeline using FastAPI, PostgreSQL, Redis, Celery and Gemini AI.",
+      "language": "Python",
+      "stargazers_count": 0,
+      "updated_at": "2026-06-26T07:24:38Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "ai-resume-analyzer-pro",
+      "html_url": "https://github.com/Aravind628187/ai-resume-analyzer-pro",
+      "description": null,
+      "language": "CSS",
+      "stargazers_count": 0,
+      "updated_at": "2026-06-22T14:46:51Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Car-price-prediction-system",
+      "html_url": "https://github.com/Aravind628187/Car-price-prediction-system",
+      "description": "Developed a full-stack car price prediction system using MERN stack with integrated machine learning model for real-time price estimation.",
+      "language": "CSS",
+      "stargazers_count": 0,
+      "updated_at": "2026-06-06T04:46:08Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "odooTraveloopHackathon",
+      "html_url": "https://github.com/Aravind628187/odooTraveloopHackathon",
+      "description": " Traveloop is a personalized multi-city travel planning platform built for the Odoo x Parul University Hackathon 26.  The application helps users plan, organize, and manage trips with ease by providing itinerary building, activity management, budget estimation, and trip sharing features in a modern and interactive interface.",
+      "language": "CSS",
+      "stargazers_count": 0,
+      "updated_at": "2026-05-10T11:24:13Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "AI-Resume-Analyzer",
+      "html_url": "https://github.com/Aravind628187/AI-Resume-Analyzer",
+      "description": "AI-powered Resume Analyzer that extracts resume content and provides smart feedback using Google Gemini AI and Flask.",
+      "language": "Python",
+      "stargazers_count": 2,
+      "updated_at": "2026-03-22T18:23:57Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "digit-recognition-cnn",
+      "html_url": "https://github.com/Aravind628187/digit-recognition-cnn",
+      "description": "This project implements a Convolutional Neural Network (CNN) to recognize handwritten digits (0\u20139) from grayscale images. The model is trained on the MNIST dataset and achieves high accuracy by automatically learning visual patterns such as edges, curves, and shapes.",
+      "language": "Python",
+      "stargazers_count": 2,
+      "updated_at": "2026-03-13T19:21:07Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "DAA-Visualizer-",
+      "html_url": "https://github.com/Aravind628187/DAA-Visualizer-",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 1,
+      "updated_at": "2026-03-13T19:21:04Z",
+      "fork": false,
+      "archived": false
+    }
+  ]
+}

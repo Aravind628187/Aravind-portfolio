@@ -20,7 +20,7 @@ jobs:
 
       - name: Fetch LeetCode Count
         run: |
-          curl -X POST https://leetcode.com/graphql \
+          curl --fail --silent --show-error -X POST https://leetcode.com/graphql \
           -H "Content-Type: application/json" \
           -d '{
             "query":"query userProblemsSolved($username: String!) { matchedUser(username: $username) { submitStatsGlobal { acSubmissionNum { difficulty count } } } }",
@@ -29,12 +29,15 @@ jobs:
 
       - name: Generate stats.json
         run: |
-          TOTAL=$(jq '.data.matchedUser.submitStatsGlobal.acSubmissionNum[0].count' result.json)
+          TOTAL=$(jq -e '.data.matchedUser.submitStatsGlobal.acSubmissionNum[0].count' result.json)
 
+          test "$TOTAL" -ge 0
+          VERIFIED_AT=$(date -u +%Y-%m-%dT%H:%M:%SZ)
           cat > public/stats.json <<EOF
           {
             "leetcodeSolved": $TOTAL,
-            "hackerrankSolved": 25
+            "hackerrankSolved": null,
+            "verifiedAt": "$VERIFIED_AT"
           }
           EOF
 
