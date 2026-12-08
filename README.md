@@ -49,7 +49,7 @@ Hash routing works with an ordinary static Vite deployment and does not require 
 - `/#/projects/leadflow-pro`
 - `/#/projects/orbit-erp-crm`
 - `/#/recruiter`
-- `/#/resume/ai-ml`, `/#/resume/software`, `/#/resume/current`
+- `/#/resume/ai-ml`, `/#/resume/software` (legacy `current` route opens the same selector)
 
 Unknown application routes show the branded 404 view. Hash routes are client-side shareable links; they are not separate server-rendered pages with individual social metadata.
 
@@ -77,7 +77,7 @@ Unknown application routes show the branded 404 view. Hash routes are client-sid
 | `tests/algorithms.test.js`, `tests/search.test.js`, `package.json` | Dependency-free Node test suite and test command |
 | `README.md` | Implementation report and operating instructions |
 
-Existing genuine project images, certificates, `/resume.pdf`, `/stats.json`, and the statistics refresh workflow are preserved.
+Existing genuine project images, certificates, the two PDFs in `/resumes/`, `/stats.json`, and the statistics refresh workflow are preserved.
 
 ## Verification
 
@@ -97,10 +97,8 @@ Existing genuine project images, certificates, `/resume.pdf`, `/stats.json`, and
 
 ## Evidence, missing assets, and limitations
 
-- The only supplied resume is `public/resume.pdf`, inspected with PDFKit. It is a genuine general engineering resume. The requested latest AI/ML and Software Engineer editions remain missing:
-  - `public/resumes/aravind-ai-ml-engineer.pdf`
-  - `public/resumes/aravind-software-engineer.pdf`
-- To activate new resume editions after adding the genuine PDFs, update `resumeOptions` in `src/data.js` with their file paths and availability. Do not replace them with invented resume content.
+- Two supplied PDFs are stored unchanged in `public/resumes/`: `Aravind_Kumar_AI_ML_Engineer_Resume.pdf` and `Aravind_Kumar_Software_Engineer_Resume.pdf`. Resume metadata and download filenames live in `src/data.js`.
+- Each resume supports a native preview dialog, direct opening in a new tab, and downloading. The selector is shared by navigation, hero, contact, footer, and recruiter controls.
 - Genuine application screenshots remain missing for Support Copilot and Orbit ERP + CRM. Their current presentation is explicitly a documentation-based architecture, not a fabricated screenshot. Suggested destinations: `src/assets/support-copilot.jpg` and `src/assets/orbit-erp-crm.jpg`.
 - No screen recording was attached to this request; review used the existing site, source, assets, and rendered screenshots.
 - No verified SAMANVI repository or assets were present in the inspected data. It is not invented or listed.

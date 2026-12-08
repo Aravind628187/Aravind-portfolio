@@ -89,8 +89,7 @@ const orbit = {
 };
 export const projects = [...originalProjects, orbit].map(p => ({...p, ...engineering[p.repo], source:`${github}/${p.repo}#readme`}));
 export const resumeOptions = [
-  { id:'ai-ml', title:'AI & ML Engineer Resume', available:false, requiredFile:'public/resumes/aravind-ai-ml-engineer.pdf' },
-  { id:'software', title:'Software Engineer Resume', available:false, requiredFile:'public/resumes/aravind-software-engineer.pdf' },
-  { id:'current', title:'Current Engineering Resume', available:true, file:'/resume.pdf' },
+  { id:'ai-ml', title:'AI & ML Engineer', label:'PRIMARY PROFILE', file:'/resumes/Aravind_Kumar_AI_ML_Engineer_Resume.pdf', filename:'Aravind_Kumar_AI_ML_Engineer_Resume.pdf', description:'Focused on Machine Learning, Generative AI, Deep Learning, LLM-powered applications, and intelligent system development.', skills:['Python','Machine Learning','Generative AI','LLMs','RAG','FastAPI'] },
+  { id:'software', title:'Software Engineer', label:'SOFTWARE ENGINEERING', file:'/resumes/Aravind_Kumar_Software_Engineer_Resume.pdf', filename:'Aravind_Kumar_Software_Engineer_Resume.pdf', description:'Focused on scalable full-stack applications, backend engineering, REST APIs, databases, automated testing, and software deployment.', skills:['Java','Python','React','Node.js','PostgreSQL','Docker'] },
 ];
 export const credentialCategories = ['Programming','Programming','Data & AI','Development','Participation'];

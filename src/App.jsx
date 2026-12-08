@@ -30,7 +30,7 @@ export default function App() {
   return()=>{controller.abort();clearTimeout(toastTimer.current);};
  },[]);
  useEffect(()=>{
-  const key=e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(command.current.open)command.current.close();else{document.querySelectorAll('dialog[open]').forEach(d=>d.close());command.current.showModal();}}if(e.key==='Escape'){setMenu(false);const open=document.querySelector('dialog[open]');if(open){e.preventDefault();open.close();}}};
+  const key=e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(command.current.open)command.current.close();else{document.querySelectorAll('dialog[open]').forEach(d=>d.close());command.current.showModal();}}if(e.key==='Escape'){setMenu(false);const open=[...document.querySelectorAll('dialog[open]')].at(-1);if(open){e.preventDefault();open.close();}}};
   const navigate=()=>{setMenu(false);document.querySelectorAll('dialog[open]').forEach(d=>d.close());};
   window.addEventListener('keydown',key);window.addEventListener('hashchange',navigate);
   return()=>{window.removeEventListener('keydown',key);window.removeEventListener('hashchange',navigate);};
@@ -45,7 +45,7 @@ export default function App() {
  const project=route.startsWith('projects/')?projects.find(p=>p.slug===route.slice(9)):null;
  let page;
  if(project)page=<ProjectCaseStudy key={project.slug} project={project} notify={notify}/>;
- else if(recruiter)page=<RecruiterView notify={notify}/>;
+ else if(recruiter)page=<RecruiterView notify={notify} onResume={()=>openModal(resume)}/>;
  else if(route.startsWith('resume/')&&['ai-ml','software','current'].includes(route.slice(7)))page=<ResumeExperience key={route} selected={route.slice(7)}/>;
  else if(route)page=<NotFound/>;
  else page=<main id="main"><Hero onResume={()=>openModal(resume)} stats={stats}/><About/><ExpertiseExplorer/><Work/><LabSection/><Journey/><DeveloperActivity/><CredentialArchive/><Contact onResume={()=>openModal(resume)} notify={notify}/></main>;
@@ -58,7 +58,7 @@ export default function App() {
    <button className="mobile-search icon-button" onClick={()=>openModal(command)} aria-label="Search portfolio"><Search size={18}/></button><button className="menu-toggle" aria-expanded={menu} aria-controls="navigation" onClick={()=>setMenu(!menu)}>{menu?'Close':'Menu'} <span>{menu?'−':'+'}</span></button>
   </header>
   <Suspense fallback={<main className="route-page wrap" id="main"><p role="status">Loading the engineering view…</p></main>}>{page}</Suspense>
-  <Footer/>
+  <Footer onResume={()=>openModal(resume)}/>
   {!recruiter&&<button className="assistant-launcher" onClick={()=>openModal(assistant)} aria-label="Ask Aravind’s Portfolio"><MessageSquare size={18} aria-hidden="true"/><span>Ask the portfolio</span><span className="local-mode-dot"/></button>}
   <CommandPalette dialog={command}/><PortfolioAssistant dialog={assistant}/><ResumeExperience dialog={resume}/>
   <div className={`toast ${toast?'show':''}`} role="status" aria-live="polite">{toast}</div>
